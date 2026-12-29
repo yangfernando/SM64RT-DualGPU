@@ -1,0 +1,17 @@
+{
+  "commit": "47d6033ce6a89bcd45391242cee0367ce8c0bdf3",
+  "submodules": [
+    {
+      "path": "src/rt64lib/contrib/DLSS",
+      "commit": "7150beb500e52888317aad54b093cfa8b6d24d5c"
+    },
+    {
+      "path": "src/rt64lib/contrib/DLSS/NVIDIAImageScaling",
+      "commit": "35e13ba316c98eeecf16f37eae70ce88019911f6"
+    },
+    {
+      "path": "src/rt64lib/contrib/xess",
+      "commit": "0d32d340598c87bba6f632127231a47e9412157d"
+    }
+  ]
+}

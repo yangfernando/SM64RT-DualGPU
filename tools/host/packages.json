@@ -1,0 +1,222 @@
+{
+  "util-linux": {
+    "file": "util-linux-2.42.4-1-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "124832c1c66bfc090ed7f2679ccf96c38961d881090ee6ed28a8a804e360ea11"
+  },
+  "libintl": {
+    "file": "libintl-0.22.5-1-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "336d66b9d95cf9c1804958f8e260762a3e83bf158ed5981f783bc772a31073cf"
+  },
+  "libiconv": {
+    "file": "libiconv-1.19.1-1-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "74efd2897aab2c68e465c6554e615d40c3c83d2e0a51a87309851030ca794cb9"
+  },
+  "gcc-libs": {
+    "file": "gcc-libs-16.2.0-1-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "50e1bbbb1b4186ba1ed8c08cdbb5c0a8c2343e4b5747bace24273e26fb148471"
+  },
+  "libreadline": {
+    "file": "libreadline-8.3.006-2-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "e6c44cca4dcfd3821a4bcfca36bfef244af184e6963076bfcb15727001bfe8d2"
+  },
+  "ncurses": {
+    "file": "ncurses-6.6-2-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "828c92f09b17f00d3b49362fcfa4affa58e5e50e238f290ea36eb7a690da3acb"
+  },
+  "which": {
+    "file": "which-2.26-1-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "019c7f47d07b986b21d2c58729808e95e91b2553164495ec57f84036d8799c3a"
+  },
+  "file": {
+    "file": "file-5.48-3-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "e703e92eb64da5f6c797b56fa56f125638054f3348e37e572c6f28768ac04cec"
+  },
+  "libzstd": {
+    "file": "libzstd-1.6.0-1-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "a07c65034dccb9a3d6ce86910b540ce90e68c1f4d66a07258ea72b9409b520c6"
+  },
+  "liblzma": {
+    "file": "liblzma-5.8.5-1-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "943413b5329ec4d3e18a936f13ca0d88c06e30f1177bf5d9007cdd396d169d98"
+  },
+  "libbz2": {
+    "file": "libbz2-1.0.8-5-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "b4a7394f5a93dc1596b6d46aa18c6365e2126a44e0355e48092c55e986833c0c"
+  },
+  "zlib": {
+    "file": "zlib-1.4-1-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "bafd3abf8b773ec28b6571d465a53a4e7afed4824cc1eec52f3bfbd6fa556ab9"
+  },
+  "diffutils": {
+    "file": "diffutils-3.12-1-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "7902c8ce3d4dd69a0f5e98dc9d5c83c17b23314ba486169db57ef6e2835ce3b6"
+  },
+  "gawk": {
+    "file": "gawk-5.4.2-1-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "50d9bac1ff74bdbe2449006f38b6e06a211007287104cf18133394510b0341ee"
+  },
+  "mpfr": {
+    "file": "mpfr-4.2.2-2-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "438f338e686cb2e20b805ffd74385f0d23ff9dc72026f4fd425fc15c8128491d"
+  },
+  "gmp": {
+    "file": "gmp-6.3.0-2-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "f84536138e618d47a1df2da83916cfebbd449f159ffad52f994a71060a41cf34"
+  },
+  "grep": {
+    "file": "grep-1~3.12-1-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "f7e7967b01b283a394834b10e8bb52b04b0839bc38ae7b4e908a1617cbe25bc7"
+  },
+  "libpcre2_8": {
+    "file": "libpcre2_8-10.50-1-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "10333060022fc7108797756c741ef81c101ac736bf9c55a17452733b8ccbb137"
+  },
+  "sed": {
+    "file": "sed-4.10-1-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "8f3403c0e52dd8deb91ef0700075e190cfcd020d25913f7bffc36b61ad53da33"
+  },
+  "findutils": {
+    "file": "findutils-4.11.0-3-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "1ffa5479694ed9fc8740f1545738af73a5a1da84a40c8b788e2ec274d16d2b6c"
+  },
+  "coreutils": {
+    "file": "coreutils-9.0-1-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "5f7a90dcd42b9c01f254c87312e731344d84c46be495ac0432d674dab3ba2442"
+  },
+  "bash": {
+    "file": "bash-5.3.20-3-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "e7045fbbf82deb2551acd8386e1163236107c35952f0659bdbe4f5222269cd83"
+  },
+  "msys2-runtime": {
+    "file": "msys2-runtime-3.6.12-1-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "c0dbaa624e29be6d08cf5c65609dca6c749431109e4572bf446a3ca9b4c4fd7c"
+  },
+  "make": {
+    "file": "make-4.4.1-3-x86_64.pkg.tar.zst",
+    "repo": "msys/x86_64",
+    "sha256": "af0bdba17f06fe037f0194069adaa31a8fe45f1a11381501896aea1fae37bd5d"
+  },
+  "mingw-w64-ucrt-x86_64-glew": {
+    "file": "mingw-w64-ucrt-x86_64-glew-2.3.1-4-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "69cf8d2d95edc36f481d44e2a926520bd43d3aa098246e46b57abe5d11364065"
+  },
+  "mingw-w64-ucrt-x86_64-gcc": {
+    "file": "mingw-w64-ucrt-x86_64-gcc-16.2.0-9-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "6e76f9c6e221d5e00c3a61db8329ab8d12e0a1d2eb191f408815dc5b04f35be8"
+  },
+  "mingw-w64-ucrt-x86_64-zstd": {
+    "file": "mingw-w64-ucrt-x86_64-zstd-1.6.0-1-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "d3595d9ea9f2f8dc40c497c7386a4a666479833d9b46cc3a4ea8b70cf524e0e5"
+  },
+  "mingw-w64-ucrt-x86_64-cc-libs": {
+    "file": "mingw-w64-ucrt-x86_64-cc-libs-16.2.0-9-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "33b6ed4c8a3a43b89c63f41d6f0c03d5443f83d95a9259ea01eaa8478faba2b2"
+  },
+  "mingw-w64-ucrt-x86_64-libstdc++": {
+    "file": "mingw-w64-ucrt-x86_64-libstdc++-16.2.0-9-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "a5f84e7ef4c3509d92ece3600c8bea4330a4d49ca85050391e51d24205c21005"
+  },
+  "mingw-w64-ucrt-x86_64-tzdata": {
+    "file": "mingw-w64-ucrt-x86_64-tzdata-2026f-1-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "dd8af2f770b3241d8c299343c12cd4d7e3b94c47195608158d28788a01575323"
+  },
+  "mingw-w64-ucrt-x86_64-libwinpthread": {
+    "file": "mingw-w64-ucrt-x86_64-libwinpthread-14.0.0.r777.g38da246f8-2-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "521ff237e112e56378d0a29457e88dabdccc1d8d1718d26cd813ab22e25ea875"
+  },
+  "mingw-w64-ucrt-x86_64-libgcc": {
+    "file": "mingw-w64-ucrt-x86_64-libgcc-16.2.0-9-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "26166b44c58f27b1425f58ef7d774dde170716cf1b2e4efd37e827a96e6fe8c7"
+  },
+  "mingw-w64-ucrt-x86_64-zlib": {
+    "file": "mingw-w64-ucrt-x86_64-zlib-1.4-3-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "6fdf77245cf360cb487e5494178092fc6108fdc6271f8c058af84cf679be9356"
+  },
+  "mingw-w64-ucrt-x86_64-winpthreads": {
+    "file": "mingw-w64-ucrt-x86_64-winpthreads-14.0.0.r777.g38da246f8-2-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "69f8c86b48ef19de90537423be321ce315bb0342213532b448330a48d1408f79"
+  },
+  "mingw-w64-ucrt-x86_64-crt": {
+    "file": "mingw-w64-ucrt-x86_64-crt-14.0.0.r777.g38da246f8-2-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "70e07cad0db01e5f2d8a84a8c30df1704a7e9e470af3eb887d08cdb6648ef8a5"
+  },
+  "mingw-w64-ucrt-x86_64-headers": {
+    "file": "mingw-w64-ucrt-x86_64-headers-14.0.0.r777.g38da246f8-2-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "b4e4ac07e2985c7e9e8c2a2f012ab01bc868f2e7bf8e981d9fe24fffd2283468"
+  },
+  "mingw-w64-ucrt-x86_64-windows-default-manifest": {
+    "file": "mingw-w64-ucrt-x86_64-windows-default-manifest-20260815-2-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "89628e74280d03c8a49e6addebc1b7a9ead85629754f0fb7df36d66dcc035730"
+  },
+  "mingw-w64-ucrt-x86_64-mpfr": {
+    "file": "mingw-w64-ucrt-x86_64-mpfr-4.2.2-5-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "54a8730cade5b615ad4c8dd8eb7eb3e064d69ad830b047f6b31c5e8c7d7b30ff"
+  },
+  "mingw-w64-ucrt-x86_64-gmp": {
+    "file": "mingw-w64-ucrt-x86_64-gmp-6.3.0-3-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "c9b9a57e997e450ce420adc8878aac8a5625b918f40eba399a38b0d2cbc5aa91"
+  },
+  "mingw-w64-ucrt-x86_64-mpc": {
+    "file": "mingw-w64-ucrt-x86_64-mpc-1.4.1-1-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "f06556e811c711ce91609484e31d358e4f495811ba29813bf2284a3b236d82ce"
+  },
+  "mingw-w64-ucrt-x86_64-isl": {
+    "file": "mingw-w64-ucrt-x86_64-isl-0.28-1-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "8594e01a253d5a72646c586cf5a1626c1b1c2be7c30060fe67abd9bebe3fe223"
+  },
+  "mingw-w64-ucrt-x86_64-binutils": {
+    "file": "mingw-w64-ucrt-x86_64-binutils-2.47-5-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "5a7d1127df76c2a06e37659cee57b18a3e4a59b2714e71469aa90049831a667d"
+  },
+  "mingw-w64-ucrt-x86_64-gettext-runtime": {
+    "file": "mingw-w64-ucrt-x86_64-gettext-runtime-1.0-2-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "9d52ec4e0105073e8926d23a4343a049749c7a266981ca103194951d2c49040b"
+  },
+  "mingw-w64-ucrt-x86_64-libiconv": {
+    "file": "mingw-w64-ucrt-x86_64-libiconv-1.19.1-1-any.pkg.tar.zst",
+    "repo": "mingw/ucrt64",
+    "sha256": "8a45dc317a285a036bddd79e01505d67b79e44ff49fc3f6e7177a5ea98d098cf"
+  }
+}

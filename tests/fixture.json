@@ -1,0 +1,13 @@
+{
+  "kind": "synthetic",
+  "revision": "offline-fixture-v1",
+  "replay": "deterministic-frame-intervals",
+  "settings": "artificial ticks only, no GPU",
+  "warmup": 300,
+  "frames": 1000,
+  "display": "B",
+  "adapters": {
+    "A": ["A1.csv", "A2.csv", "A3.csv"],
+    "B": ["B1.csv", "B2.csv", "B3.csv"]
+  }
+}
