@@ -71,7 +71,19 @@ In `--realtime` mode, gameplay logic stays locked at 30 Hz while the render thre
 | **Unified Material PT (Deep)** | `--gi 4 --bounces 8 --material-pt --realtime` | 12.90 | **24.04** | 8.14 → **15.90 FPS** | Deeper refraction/reflection · [report](reports/material-pt-20261229.md) |
 | **Unified Material PT (Max)** | `--gi 8 --bounces 8 --material-pt --realtime` | 6.51 | **12.61** | 3.92 → **8.41 FPS** | High-quality reference · [report](reports/material-pt-20261229.md) |
 
-### 2. Fixed-Work & Uncapped Benchmarks (Paired Speedup)
+### 2. Real-Time Software Latency (Native 4K)
+
+In-app latency from logic update to primary GPU completion after Present (excludes controller & display scanout; [full breakdown](reports/health-20261229.md#帧时间和延迟)):
+
+| GI / Bounces | GPUs | FPS | P50 (ms) | P95 (ms) | P99 (ms) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| **4 / 4** | 2 | 65.03 | **32.36** | **54.93** | 60.54 |
+| **4 / 8** | 1 → 2 | 34.39 → 59.62 | 39.79 → **32.63** | 93.65 → **61.29** | 100.81 → 68.33 |
+| **8 / 8** | 1 → 2 | 20.31 → 36.54 | 49.98 → **39.48** | 146.10 → **92.18** | 154.22 → 96.20 |
+
+Same-frame dual-GPU rendering cuts P95 latency by **32.36 ms** at GI 4/8 and **53.92 ms** at GI 8/8.
+
+### 3. Fixed-Work & Uncapped Benchmarks (Paired Speedup)
 
 | Benchmark | Settings | Single-GPU FPS | Dual-GPU FPS | Paired Speedup | Notes & Data |
 | --- | --- | ---: | ---: | ---: | --- |
