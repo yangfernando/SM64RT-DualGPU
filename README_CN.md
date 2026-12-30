@@ -201,7 +201,7 @@ sm64rt-mgpu/
 
 ## 开源许可与法律声明
 
-本仓库中的原创代码、补丁脚本、着色器、测试与文档均采用 **[MIT 许可证](LICENSE)** 开源。
+本仓库中的原创代码、补丁脚本、着色器、测试与文档均采用 **[GNU GPL v3.0 许可证](LICENSE)** 开源。
 
 锁定引用的上游项目（RT64、SM64RT、SDL2 以及可选的 DLSS / NIS / XeSS 子模块等）继续受各自原有许可证约束，详见 [THIRD_PARTY.md](THIRD_PARTY.md)。*Super Mario 64* 为任天堂（Nintendo）注册商标，本仓库不包含亦不分发任何受版权保护的游戏文件。
 

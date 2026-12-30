@@ -50,7 +50,7 @@ python -B tools\dev\release.py --output github-release-20261229
 在 GitHub 新建一个**空仓库**（不要勾选初始化 README、`.gitignore` 或 License），确认所有者与可见性（Private 或 Public）：
 
 - **公开仓库就绪检查**：
-  1. 根目录已包含 [LICENSE](../LICENSE)（MIT 许可证）及双语 [README.md](../README.md) / [README_CN.md](../README_CN.md)，第三方边界见 [THIRD_PARTY.md](../THIRD_PARTY.md)；
+  1. 根目录已包含 [LICENSE](../LICENSE)（GNU GPL v3.0 许可证）及双语 [README.md](../README.md) / [README_CN.md](../README_CN.md)，第三方边界见 [THIRD_PARTY.md](../THIRD_PARTY.md)；
   2. 内部协作提示词与模型分工记录已从 [release-files.txt](../tools/dev/release-files.txt) 排除；
   3. 如希望以个人 GitHub 身份署名，可在下方推送前通过 `git commit --amend` 修改默认快照署名。
 

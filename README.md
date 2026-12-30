@@ -187,7 +187,7 @@ sm64rt-mgpu/
 
 ## License & Legal Notice
 
-Original code, patch scripts, shaders, tests, and documentation in this repository are licensed under the **[MIT License](LICENSE)**.
+Original code, patch scripts, shaders, tests, and documentation in this repository are licensed under the **[GNU General Public License v3.0](LICENSE)**.
 
 Pinned upstream projects ([RT64](https://github.com/DarioSamo/sm64rt-legacy-renderer), [SM64RT](https://github.com/DarioSamo/sm64rt), SDL2, and optional vendor SDK submodules such as DLSS, NIS, and XeSS) remain subject to their respective licenses — see [THIRD_PARTY.md](THIRD_PARTY.md). *Super Mario 64* is a trademark of Nintendo; no copyrighted game files are included or distributed here.
 
